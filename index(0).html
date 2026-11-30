@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f47a20">
+  <meta name="description" content="Klever Prints Media — printing, branding and indoor & outdoor signage in Ibadan, Nigeria.">
+  <title>Klever Prints Media | We Print. We Brand. We Deliver Kleverly.</title>
+  <link rel="manifest" href="manifest.json">
+  <link rel="icon" href="assets/klever-logo.jpg">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="site-header">
+  <a class="brand" href="#home" aria-label="Klever Prints Media home">
+    <img src="assets/klever-logo.jpg" alt="Klever Prints monogram">
+    <span><b>KLEVER</b><strong>PRINTS MEDIA</strong></span>
+  </a>
+  <button class="menu-toggle" id="menuToggle" aria-label="Open menu">☰</button>
+  <nav id="mainNav">
+    <a href="#services">Services</a><a href="#portfolio">Our Work</a><a href="#order">Get a Quote</a>
+    <a href="#track">Track Order</a><a class="nav-contact" href="tel:08063259606">Call Us</a>
+  </nav>
+</header>
+
+<main>
+<section class="hero" id="home">
+  <div class="hero-copy">
+    <p class="eyebrow">PRINTING • BRANDING • SIGNAGE</p>
+    <h1>We Print. We Brand.<br><em>We Deliver Kleverly.</em></h1>
+    <p class="hero-lead">Quality printing and creative branding solutions for businesses, events and individuals.</p>
+    <div class="hero-actions">
+      <a class="btn btn-orange" href="#order">Request a Quote</a>
+      <a class="btn btn-outline" href="#services">Explore Services</a>
+    </div>
+    <div class="hero-meta"><span>📍 Mokola, Ibadan, Oyo State</span><span>📞 08063259606</span></div>
+  </div>
+  <div class="hero-art">
+    <img src="assets/klever-promo-banner.jpg" alt="Klever Prints Media promotional banner and examples of printing work">
+  </div>
+</section>
+
+<section class="trust-strip">
+  <span>PRINTING</span><i>✦</i><span>BRANDING</span><i>✦</i><span>INDOOR SIGNAGE</span><i>✦</i><span>OUTDOOR SIGNAGE</span>
+</section>
+
+<section class="section" id="services">
+  <div class="section-heading">
+    <div><p class="eyebrow">WHAT WE DO</p><h2>Our Services</h2></div>
+    <p>From everyday print jobs to standout business signs, we help your brand get noticed.</p>
+  </div>
+  <div class="service-grid" id="serviceGrid"></div>
+</section>
+
+<section class="featured">
+  <div class="featured-image"><img src="assets/richie-phone-accessories-sign.jpg" alt="Richie Phone Accessories and Gadgets Hub sign sample"></div>
+  <div class="featured-copy"><p class="eyebrow">MAKE YOUR BRAND VISIBLE</p><h2>Indoor & Outdoor Signage</h2>
+    <p>Give your shop, office or business a professional look with custom signboards and branded displays.</p>
+    <a href="#order" class="text-link" data-service="Indoor & Outdoor Signage">Request signage quotation ↗</a>
+  </div>
+</section>
+
+<section class="section portfolio-section" id="portfolio">
+  <div class="section-heading">
+    <div><p class="eyebrow">SELECTED PROJECTS</p><h2>Our Work</h2></div>
+    <p>A few examples of branding and printing work supplied for our portfolio.</p>
+  </div>
+  <div class="portfolio-grid">
+    <figure><img src="assets/richie-phone-accessories-sign.jpg" alt="Richie Phone Accessories sign"><figcaption>Business Signage</figcaption></figure>
+    <figure><img src="assets/inioluwa-beauty-world-banner.png" alt="Inioluwa Beauty World banner"><figcaption>Flex Banner Design</figcaption></figure>
+    <figure><img src="assets/queen-mojirade-sign.jpg" alt="Queen Mojirade Hall of Grace sign"><figcaption>Outdoor Signage</figcaption></figure>
+    <figure class="video-card"><video controls preload="metadata" poster="assets/klever-promo-banner.jpg"><source src="assets/portfolio-work-video.mp4" type="video/mp4">Your browser does not support video.</video><figcaption>Workshop / Project Video</figcaption></figure>
+  </div>
+</section>
+
+<section class="order-section" id="order">
+  <div class="order-intro">
+    <p class="eyebrow">LET'S GET STARTED</p><h2>Request a Quote</h2>
+    <p>Tell us what you need. We'll review your requirements and confirm the final price before production.</p>
+    <div class="order-note"><b>How it works</b><ol><li>Choose your service.</li><li>Tell us the size and quantity.</li><li>Send your request on WhatsApp.</li><li>We confirm price, artwork and payment.</li></ol></div>
+    <p class="small-note">Prices are confirmed individually. No sample price is treated as an approved business rate.</p>
+  </div>
+  <form id="quoteForm" class="quote-form">
+    <label>Full name<input name="name" required placeholder="Your name"></label>
+    <label>Phone number<input name="phone" required type="tel" placeholder="Your phone number"></label>
+    <div id="itemsArea" class="order-items">
+      <div class="order-item">
+        <label>Service
+          <select name="service" class="serviceSelect" required>
+            <option value="">Select a service</option>
+          </select>
+        </label>
+        <div class="form-row">
+          <label>Quantity<input name="quantity" type="number" min="1" value="1" required></label>
+          <label>Size / dimensions<input name="size" placeholder="e.g. 6ft × 4ft"></label>
+        </div>
+        <label>Material / finishing (if known)<input name="material" placeholder="e.g. flex, SAV, acrylic, matte"></label>
+      </div>
+    </div>
+    <button class="btn btn-dark full" type="button" id="addItem">+ Add another print item</button>
+    <label>Do you need design?
+      <select name="design"><option>No, I have my artwork</option><option>Yes, I need design</option><option>I need help deciding</option></select>
+    </label>
+    <label>Delivery / collection
+      <select name="delivery"><option>Mokola, Ibadan — discuss delivery</option><option>Lagos pickup — call for location</option><option>Nationwide waybill</option></select>
+    </label>
+    <label>Additional details<textarea name="details" rows="4" placeholder="Describe your project or deadline"></textarea></label>
+    <button class="btn btn-orange full" type="submit">Send Quote Request on WhatsApp</button>
+    <p class="form-foot">Submitting opens WhatsApp with your request. Your order is not confirmed until Klever Prints Media contacts you.</p>
+    <p id="formStatus" class="form-status" role="status"></p>
+  </form>
+</section>
+
+<section class="track-section" id="track">
+  <div><p class="eyebrow">ORDER UPDATES</p><h2>Track Your Order</h2>
+  <p>For an update on an existing job, contact us with your order reference.</p></div>
+  <div class="track-box"><label for="orderRef">Your order reference</label><input id="orderRef" placeholder="e.g. KPM-2026-00001"><a class="btn btn-dark full" id="trackWhatsApp" href="#">Request Order Update</a><small>Live order tracking will be enabled when the secure order system is connected.</small></div>
+</section>
+
+<section class="contact-band">
+  <div><p class="eyebrow">READY TO PRINT?</p><h2>Let's bring your ideas to life.</h2><p>Mokola, Ibadan, Oyo State, Nigeria</p></div>
+  <div class="contact-actions"><a class="btn btn-orange" href="https://wa.me/2348132696625" target="_blank" rel="noopener">WhatsApp 08132696625</a><a class="btn btn-outline-light" href="tel:08063259606">Call 08063259606</a></div>
+</section>
+</main>
+
+<footer>
+  <div class="footer-brand"><img src="assets/klever-logo.jpg" alt=""><b>KLEVER PRINTS MEDIA</b></div>
+  <p>We Print. We Brand. We Deliver Kleverly.</p>
+  <p>📍 Mokola, Ibadan, Oyo State, Nigeria</p>
+  <p>WhatsApp: 08132696625 &nbsp; | &nbsp; Call: 08063259606</p>
+  <p class="copyright">© <span id="year"></span> Klever Prints Media. All rights reserved.</p>
+</footer>
+<a class="floating-whatsapp" href="https://wa.me/2348132696625" target="_blank" rel="noopener" aria-label="Chat on WhatsApp">✆</a>
+<script src="app.js"></script>
+</body>
+</html>
